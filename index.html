@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyrical-Glass | 动态歌词渲染引擎</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <!-- Load Google Fonts for a premium look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;600;900&family=Noto+Sans+SC:wght@300;500;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <canvas id="lyricCanvas"></canvas>
+        <div id="controls" class="glass-ui">
+            <button id="playBtn" class="btn-glow">PLAY</button>
+            <div id="trackInfo">
+              <span id="songTitle">Lyrical-Glass</span>
+              <span id="artistName">Dynamic Engine Demo</span>
+            </div>
+        </div>
+        <audio id="musicSource" crossOrigin="anonymous"></audio>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
